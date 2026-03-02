@@ -10,7 +10,7 @@ MongoDB (Database)
 
 Redis + BullMQ (Queue Processing)
 
-Cron Job (Hourly Automation)
+Cron Job (Hourly)
 
 Redis is required because the system uses BullMQ for background job processing.
 Make sure Redis is running before starting the worker.
@@ -132,6 +132,7 @@ REDIS_HOST=localhost
 REDIS_PORT=6379
 QUEUE_NAME=job-import-queue
 WORKER_CONCURRENCY=20
+BATCH_SIZE=500
 Frontend (.env.local)
 NEXT_PUBLIC_API_URL=http://localhost:8000
 Summary
